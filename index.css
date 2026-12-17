@@ -1,0 +1,22 @@
+.iconCinta, .iconPalomita, .iconPeli, .iconTiquet {
+    background-image: url(assets/junto.png);
+    width: 37px;
+    height: 37px;
+}
+
+
+.iconCinta {
+    background-position: -0px 0px;
+}
+
+.iconPalomita {
+    background-position: -37px 0px;
+}
+
+.iconPeli {
+    background-position: -74px 0px;
+}
+
+.iconTiquet {
+    background-position: -111px 0px;
+}
